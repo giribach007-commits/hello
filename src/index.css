@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-background: #f3f5f4;
+  --color-surface: #ffffff;
+  --color-foreground: #16201f;
+  --color-muted: #5c6b69;
+  --color-border: #dde3e1;
+  --color-primary: #0f5257;
+  --color-primary-soft: #e3eeee;
+  --color-accent: #e9a23b;
+  --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+}
